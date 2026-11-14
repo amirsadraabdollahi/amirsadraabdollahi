@@ -1,6 +1,6 @@
 Hi there, I'm **Amirsadra Abdollahi** 👋 
 
-I am a **Backend Developer** and **researcher** currently based in Montreal, QC, Canada. I am currently pursuing my M.Sc. in Electrical and Computer Engineering at McGill University, where I work on diffusion models for wireless channel prediction in the Broadband Access Communications Lab.
+I am a **Backend Developer** and **researcher** currently based in Montreal, QC, Canada. I am currently pursuing my M.Sc. in Electrical and Computer Engineering at McGill University, where I work on Samoza, a spatial operating system for AI systems at the edge, in the Advanced Networking Research Lab.
 
 📄 [Download my CV](assets/Amirsadra_Abdollahi_CV.pdf)
 
@@ -17,7 +17,16 @@ I am a **Backend Developer** and **researcher** currently based in Montreal, QC,
 
 ## 🔬 Research
 
-**Broadband Access Communications Lab (McGill University)** - Research Assistant (Jan 2026 - Present)
+**Advanced Networking Research Lab (McGill University)** - Research Assistant (Sep 2026 - Present)
+
+Supervisor: [Prof. Muthucumaru Maheswaran](https://cs.mcgill.ca/~maheswar/)
+
+* *Samoza: a spatial operating system for AI systems at the edge:* Built mobility-handoff mechanisms in Samoza's Go runtime and resource manager, including shared topology pools, binding release that drains in-flight work, signed capability tokens, and push signals to the resource manager.
+
+* Built an analytical model of mobility handoffs covering guidance gaps at region boundaries, maximum supported speeds, thrashing, and queueing at the binder.
+
+
+**Broadband Access Communications Lab (McGill University)** - Research Assistant (Jan 2026 - Sep 2026)
 
 Supervisor: [Prof. Tho Le-Ngoc](https://www.mcgill.ca/ece/tho-le-ngoc)
 
@@ -47,9 +56,11 @@ Supervisor: [Prof. Abbas Heydarnoori](http://ise.ce.sharif.ir/director/)
 
 **Software Engineer Intern (Backend Developer)** at [DDMAL (Distributed Digital Music Archives & Libraries Lab)](https://ddmal.ca/) (May 2026 - Aug 2026)
 
-* Provisioned and configured a lightweight Kubernetes cluster using k3s for the lab's software services.
+* Led the lab's move of 11 production services (Django, FastAPI, Next.js, Solr, Celery/RabbitMQ, PostgreSQL) from VMs and Docker Swarm to a self-managed Kubernetes (k3s) cluster, including manifests, staging environments, GitHub Actions CI/CD, and the traffic switchover through an Ansible-managed nginx edge router.
 
-* Migrated legacy services to Kubernetes, improving deployment consistency, scalability, and maintainability.
+* Built monitoring and alerting from scratch with Prometheus, Grafana, and Alertmanager via Helm: 50+ alert rules, Slack alerts by severity, and uptime and certificate checks on about 21 sites.
+
+* Developed [SESEMMI](https://sesemmi.linkedmusic.ca/), an LLM tool that turns plain-language questions into SPARQL queries over 14 linked music databases (Next.js/TypeScript, FastAPI, self-hosted Ollama on Kubernetes). It won the NFDI4Culture HERMES Data Challenge "From Notes to Nodes" (2026).
 
 
 **Software Engineer (Backend Developer)** at [Cafe Bazaar](https://cafebazaar.ir) (Jan 2022 - Dec 2025) 
@@ -88,22 +99,24 @@ Supervisor: [Prof. Abbas Heydarnoori](http://ise.ce.sharif.ir/director/)
 
 ## 👨‍🏫 Teaching Assistant
 
-* **Programming Languages**, Prof. Izadi (Fall 2023)
+* **Programming Languages**, [Prof. Izadi](https://sharif.edu/~izadi/) (Fall 2023)
 
 * **Software Engineering**, Prof. Rivadeh (Fall 2023)
 
 * **Systems Analysis and Design**, Prof. Aghamohammadi (Fall 2023)
 
-* **Machine Learning**, Prof. Sharifi-Zarchi (Fall 2022)
+* **Machine Learning**, [Prof. Sharifi-Zarchi](https://scholar.google.com/citations?user=GbJMZLIAAAAJ&hl=en) (Fall 2022)
 
-* **Artificial Intelligence**, Prof. Rohban (Fall 2022, Spring 2022)
+* **Artificial Intelligence**, [Prof. Rohban](http://sharif.edu/~rohban/) (Fall 2022, Spring 2022)
 
-* **Probability and Statistics**, Prof. Najafi (Spring 2021)
+* **Probability and Statistics**, [Prof. Najafi](https://scholar.google.com/citations?user=N_zYPC0AAAAJ&hl=en) (Spring 2021)
 
-* **Advanced Programming**, Prof. Fazli (Fall 2020)
+* **Advanced Programming**, [Prof. Fazli](http://sharif.edu/~fazli/) (Fall 2020)
 
 
 ## 🏆 Honors & Awards
+
+* Winner of the NFDI4Culture **HERMES Data Challenge** "From Notes to Nodes" (2026) for [SESEMMI](https://sesemmi.linkedmusic.ca/), an AI-driven exploration tool for musicological data in the Culture Knowledge Graph, with a travel grant to the awards ceremony at the 6th Culture Community Plenary in Bochum, Germany (Nov 2026). [award_letter](assets/NFDI4Culture_CCP6_invitationAbdollahi.pdf)
 
 * Ranked 121st in the Nation-Wide University Entrance Examination among over 164,000 participants (B.Sc. in Mathematics and Physics, 2019).
 
