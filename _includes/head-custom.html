@@ -6,8 +6,40 @@
 <!-- Setup Google Analytics -->
 {% include head-custom-google-analytics.html %}
 
-<link rel="shortcut icon" type="image/png" href="{{ '/assets/hacker.png' | relative_url }}">
+<link rel="icon" type="image/png" href="{{ '/assets/hacker.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/hacker.png' | relative_url }}">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Amirsadra Abdollahi",
+  "alternateName": "Sadra Abdollahi",
+  "url": "https://amirsadraabdollahi.github.io",
+  "image": "https://amirsadraabdollahi.github.io/assets/hacker.png",
+  "email": "mailto:abdollahiamirsadra@gmail.com",
+  "jobTitle": "Backend Developer & M.Sc. Researcher",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "McGill University"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Sharif University of Technology"
+  },
+  "knowsAbout": [
+    "Backend Engineering",
+    "Distributed Systems",
+    "Edge AI",
+    "Kubernetes",
+    "Go",
+    "Python"
+  ],
+  "sameAs": [
+    "https://github.com/amirsadraabdollahi",
+    "https://www.linkedin.com/in/amirsadra-abdollahi"
+  ]
+}
+</script>
 
 <!-- end custom head snippets -->
-
-

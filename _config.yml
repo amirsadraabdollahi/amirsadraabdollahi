@@ -1,6 +1,22 @@
-title: Sadra
-description: Personal Website!
+title: Amirsadra Abdollahi
+description: Backend Developer & M.Sc. Researcher at McGill University — Distributed Systems, Edge AI, Kubernetes, Go & Python
+url: "https://amirsadraabdollahi.github.io"
+baseurl: ""
+lang: en-US
+author:
+  name: Amirsadra Abdollahi
+  email: abdollahiamirsadra@gmail.com
+social:
+  name: Amirsadra Abdollahi
+  links:
+    - https://github.com/amirsadraabdollahi
+    - https://www.linkedin.com/in/amirsadra-abdollahi
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/hacker.png
 remote_theme: pages-themes/hacker@v0.2.0
 plugins:
-- jekyll-remote-theme
- 
+  - jekyll-remote-theme
+  - jekyll-seo-tag

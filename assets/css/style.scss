@@ -1,0 +1,242 @@
+---
+---
+
+@import "jekyll-theme-hacker";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  line-height: 1.65;
+  color: #e6e8e6;
+}
+
+.container {
+  max-width: 920px;
+}
+
+header {
+  padding: 24px 0 18px 0;
+  margin-bottom: 18px;
+}
+
+header h2 {
+  color: #aeb8ae;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: normal;
+  margin-top: 6px;
+}
+
+/* Sticky quick-jump navigation */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.9rem;
+  padding: 0.7rem 0;
+  margin: 0 0 1.5rem 0;
+  background: rgba(21, 21, 21, 0.94);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px dashed rgba(181, 232, 83, 0.45);
+  font-size: 0.9em;
+}
+
+.site-nav a {
+  color: #d7ded7;
+  text-decoration: none;
+  padding: 0.15rem 0.25rem;
+  transition: color 0.15s ease;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+  color: #b5e853;
+  text-decoration: underline;
+}
+
+.site-nav a.nav-cv {
+  margin-left: auto;
+  color: #b5e853;
+  border: 1px solid rgba(181, 232, 83, 0.55);
+  border-radius: 3px;
+  padding: 0.15rem 0.55rem;
+}
+
+.site-nav a.nav-cv:hover,
+.site-nav a.nav-cv:focus {
+  background: rgba(181, 232, 83, 0.14);
+  text-decoration: none;
+}
+
+/* Hero CTA bar */
+.cta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.1rem 0 2rem 0;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid rgba(99, 192, 245, 0.45);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.03);
+  color: #63c0f5;
+  text-decoration: none;
+  font-size: 0.9em;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.cta-btn:hover,
+.cta-btn:focus {
+  background: rgba(99, 192, 245, 0.12);
+  border-color: #63c0f5;
+  text-decoration: none;
+}
+
+.cta-btn-primary {
+  border-color: rgba(181, 232, 83, 0.65);
+  background: rgba(181, 232, 83, 0.1);
+  color: #b5e853;
+  font-weight: bold;
+}
+
+.cta-btn-primary:hover,
+.cta-btn-primary:focus {
+  background: rgba(181, 232, 83, 0.2);
+  border-color: #b5e853;
+  color: #d6f78f;
+}
+
+/* Section headings */
+#main_content h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px dashed rgba(181, 232, 83, 0.35);
+  scroll-margin-top: 4.5rem;
+}
+
+/* Role / Education entry blocks */
+.entry {
+  border-left: 2px solid rgba(181, 232, 83, 0.35);
+  padding-left: 1rem;
+  margin: 1.1rem 0 1.6rem 0;
+}
+
+.entry p:first-child {
+  margin-bottom: 0.25rem;
+}
+
+.entry-meta {
+  color: #9aa59a;
+  font-size: 0.88em;
+  margin-top: 0;
+  margin-bottom: 0.6rem;
+}
+
+.entry ul {
+  margin-top: 0.45rem;
+  margin-bottom: 0.4rem;
+}
+
+.entry li {
+  margin-bottom: 0.45rem;
+}
+
+/* Award highlight callout */
+.award-highlight {
+  background: rgba(181, 232, 83, 0.06);
+  border: 1px dashed rgba(181, 232, 83, 0.45);
+  border-left: 3px solid #b5e853;
+  border-radius: 4px;
+  padding: 0.9rem 1.1rem;
+  margin: 0.9rem 0 1.2rem 0;
+}
+
+.award-highlight p {
+  margin: 0;
+}
+
+/* Scannable skill pills */
+.skill-group {
+  margin-bottom: 1rem;
+}
+
+.skill-group-label {
+  font-weight: bold;
+  color: #b5e853;
+  margin-bottom: 0.4rem;
+  font-size: 0.92em;
+}
+
+.skill-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.skill-pill {
+  display: inline-block;
+  padding: 0.2rem 0.58rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(181, 232, 83, 0.3);
+  border-radius: 3px;
+  font-size: 0.85em;
+  color: #e6e8e6;
+}
+
+/* Projects & TA readability */
+#main_content p,
+#main_content li {
+  overflow-wrap: break-word;
+}
+
+/* Subtle footer */
+.site-footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px dashed rgba(181, 232, 83, 0.3);
+  color: #889288;
+  font-size: 0.85em;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 640px) {
+  header h1 {
+    margin-left: 0;
+    font-size: 24px;
+  }
+
+  header h2 {
+    font-size: 14px;
+  }
+
+  .site-nav {
+    position: static;
+    gap: 0.35rem 0.7rem;
+    font-size: 0.85em;
+  }
+
+  .site-nav a.nav-cv {
+    margin-left: 0;
+  }
+
+  .entry {
+    padding-left: 0.75rem;
+  }
+}
+
+@media print {
+  .site-nav,
+  .cta-bar,
+  header #downloads {
+    display: none;
+  }
+}
