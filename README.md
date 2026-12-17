@@ -1,8 +1,8 @@
 <nav class="site-nav" aria-label="Section navigation">
+  <a href="#education">Education</a>
   <a href="#experience">Experience</a>
   <a href="#research">Research</a>
   <a href="#awards">Awards</a>
-  <a href="#education">Education</a>
   <a href="#projects">Projects</a>
   <a href="#teaching">Teaching</a>
   <a href="#skills">Skills</a>
@@ -19,6 +19,24 @@ I am a **Backend Developer** and **researcher** based in Montreal, QC, Canada. I
   <a class="cta-btn" href="https://github.com/amirsadraabdollahi">GitHub</a>
   <a class="cta-btn" href="https://www.linkedin.com/in/amirsadra-abdollahi">LinkedIn</a>
   <a class="cta-btn" href="mailto:abdollahiamirsadra@gmail.com">Email</a>
+</div>
+
+<h2 id="education">🎓 Education</h2>
+
+<div class="entry" markdown="1">
+
+**McGill University** — M.Sc. in Electrical and Computer Engineering
+
+<p class="entry-meta">Montreal, QC, Canada · Jan 2026 – Expected Graduation Jan 2028</p>
+
+</div>
+
+<div class="entry" markdown="1">
+
+**Sharif University of Technology** — B.Sc. in Computer Engineering
+
+<p class="entry-meta">Tehran, Iran · Sep 2019 – May 2024 · GPA: <strong>18.88/20</strong> (3.91/4.00)</p>
+
 </div>
 
 <h2 id="experience">💼 Work Experience</h2>
@@ -106,24 +124,6 @@ I am a **Backend Developer** and **researcher** based in Montreal, QC, Canada. I
 </div>
 
 * **Ranked 121st in the Nation-Wide University Entrance Examination** — B.Sc. in Mathematics and Physics, among over 164,000 participants (2019, Iran).
-
-<h2 id="education">🎓 Education</h2>
-
-<div class="entry" markdown="1">
-
-**McGill University** — M.Sc. in Electrical and Computer Engineering
-
-<p class="entry-meta">Montreal, QC, Canada · Jan 2026 – Expected Graduation Jan 2028</p>
-
-</div>
-
-<div class="entry" markdown="1">
-
-**Sharif University of Technology** — B.Sc. in Computer Engineering
-
-<p class="entry-meta">Tehran, Iran · Sep 2019 – May 2024 · GPA: <strong>18.88/20</strong> (3.91/4.00)</p>
-
-</div>
 
 <h2 id="projects">🚀 Academic Projects</h2>
 
